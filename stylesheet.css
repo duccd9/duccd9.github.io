@@ -184,6 +184,7 @@ h2 {
 }
 
 .bio-links {
+  margin-top: 4px;
   text-align: center;
   color: var(--text-muted);
 }
