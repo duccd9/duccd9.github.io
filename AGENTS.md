@@ -29,6 +29,15 @@ Miscellanea → footer.
 *   **Experience & Miscellanea rows** use `.misc-row` with a pastel
     `.colored-box` label on the left. Experience roles use `.exp-role` (title
     left, dates right) followed by an `.exp-list` of bullets.
+*   **Company links**: in the bio, in News items about joining a company, and
+    in Experience role lines, each company name links to its official site,
+    parent included ("Green SM (Vingroup)" links both): Green SM
+    `https://www.greensm.com/`, VinSOC `https://vinsoc.ai/en`, Vingroup
+    `https://vingroup.net/`, FPT Smart Cloud `https://fptsmartcloud.com/`,
+    VinBigData `https://vinbigdata.com/`. Elsewhere (the pastel box labels,
+    awards, bullets) names stay plain text; blue link text is also hard to
+    read on the pastel boxes. Add a link only after checking it is the
+    company's official site.
 *   **Publication rows** use `.paper` with a 160×160 thumbnail; the `.two`
     overlay image appears on hover (or on tap, via the script at the end of the
     page). Thumbnails are hand-written SVGs in `images/` built from the papers'
