@@ -38,6 +38,10 @@ Miscellanea → footer.
     awards, bullets) names stay plain text; blue link text is also hard to
     read on the pastel boxes. Add a link only after checking it is the
     company's official site.
+*   **Links open in a new tab** through the single `<base target="_blank">`
+    in `<head>` (browsers treat it as `noopener`): don't add `target`/`rel` to
+    individual links. An in-page anchor (`href="#..."`), if one is ever
+    added, needs `target="_self"`.
 *   **Publication rows** use `.paper` with a 160×160 thumbnail; the `.two`
     overlay image appears on hover (or on tap, via the script at the end of the
     page). Thumbnails are hand-written SVGs in `images/` built from the papers'
