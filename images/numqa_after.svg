@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" font-family="Helvetica, Arial, sans-serif">
+  <title>Program accuracy of Qwen3-8B on the public test: 15.1% without tuning, 73.8% after SFT, 77.9% after SFT + GRPO (1st of 16 teams)</title>
+  <rect x="0.5" y="0.5" width="159" height="159" rx="8" fill="#ffffff" stroke="#e4e4e0"/>
+  <text x="14" y="23" font-size="12" font-weight="700" fill="#191919">Program accuracy (%)</text>
+  <text x="14" y="37" font-size="10" fill="#666666">Qwen3-8B · 1st of 16 teams</text>
+  <!-- Columns: 1% = 0.8px, baseline at y=132; 24px wide, 4px rounded data-end, square at the baseline. -->
+  <g fill="#008a17">
+    <path d="M24 132V123.9a4 4 0 0 1 4-4h16a4 4 0 0 1 4 4V132z"/>
+    <path d="M68 132V77a4 4 0 0 1 4-4h16a4 4 0 0 1 4 4V132z"/>
+    <path d="M112 132V73.7a4 4 0 0 1 4-4h16a4 4 0 0 1 4 4V132z"/>
+  </g>
+  <path d="M16 132.5H144" stroke="#c2c2c2"/>
+  <g font-size="11" font-weight="700" fill="#191919" text-anchor="middle">
+    <text x="36" y="114">15.1</text>
+    <text x="124" y="64">77.9</text>
+  </g>
+  <g font-size="10" fill="#666666" text-anchor="middle">
+    <text x="36" y="147">Base</text>
+    <text x="80" y="147">SFT</text>
+    <text x="124" y="147">+GRPO</text>
+  </g>
+</svg>

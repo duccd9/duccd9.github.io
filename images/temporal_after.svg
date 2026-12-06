@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" font-family="Helvetica, Arial, sans-serif">
+  <title>Date arithmetic accuracy of Qwen3 on the public test across refinement rounds: 0.26, 0.96, 0.98</title>
+  <rect x="0.5" y="0.5" width="159" height="159" rx="8" fill="#ffffff" stroke="#e4e4e0"/>
+  <text x="14" y="23" font-size="12" font-weight="700" fill="#191919">Date-Arith accuracy</text>
+  <text x="14" y="37" font-size="10" fill="#666666">Qwen3 · public test</text>
+  <!-- Columns: 1.0 = 80px, baseline at y=132; 24px wide, 4px rounded data-end, square at the baseline. -->
+  <g fill="#257de0">
+    <path d="M24 132V115.2a4 4 0 0 1 4-4h16a4 4 0 0 1 4 4V132z"/>
+    <path d="M68 132V59.2a4 4 0 0 1 4-4h16a4 4 0 0 1 4 4V132z"/>
+    <path d="M112 132V57.6a4 4 0 0 1 4-4h16a4 4 0 0 1 4 4V132z"/>
+  </g>
+  <path d="M16 132.5H144" stroke="#c2c2c2"/>
+  <g font-size="11" font-weight="700" fill="#191919" text-anchor="middle">
+    <text x="36" y="105.5">0.26</text>
+    <text x="124" y="48">0.98</text>
+  </g>
+  <g font-size="10" fill="#666666" text-anchor="middle">
+    <text x="36" y="147">Iter 1</text>
+    <text x="80" y="147">Iter 2</text>
+    <text x="124" y="147">Iter 3</text>
+  </g>
+</svg>
