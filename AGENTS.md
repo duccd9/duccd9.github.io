@@ -31,7 +31,8 @@ Miscellanea → footer.
     left, dates right) followed by an `.exp-list` of bullets.
 *   **Company links**: in the bio, in News items about joining a company, and
     in Experience role lines, each company name links to its official site,
-    parent included ("Green SM (Vingroup)" links both): Green SM
+    parent included ("Green SM (Vingroup)" links both; VinSOC is written
+    alone, without "(Vingroup)"): Green SM
     `https://www.greensm.com/`, VinSOC `https://vinsoc.ai/en`, Vingroup
     `https://vingroup.net/`, FPT Smart Cloud `https://fptsmartcloud.com/`,
     VinBigData `https://vinbigdata.com/`. Elsewhere (the pastel box labels,
