@@ -48,6 +48,9 @@ Miscellanea → footer.
     page). Thumbnails are hand-written SVGs in `images/` built from the papers'
     own figures and numbers. SVGs loaded through `<img>` cannot use the page's
     web fonts, so they use `Helvetica, Arial, sans-serif`.
+*   **Favicon**: `images/favicon.png` (180×180) is the owner's laptop icon
+    (`assets/favicon.png`) on a white rounded tile, so it stays visible on
+    dark tab bars; it serves as both `icon` and `apple-touch-icon`.
 *   Update the "Last updated" date in the footer whenever the content changes.
     The "5 years of experience" figure in the bio and the meta descriptions
     (stated by the owner in Dec. 2026) goes stale over time: revisit it then too.
