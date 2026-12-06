@@ -1,3 +1,4 @@
 # Private source material (raw photo, CV source with phone number) - never publish
 assets/
 .DS_Store
+guide.md
