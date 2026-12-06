@@ -24,11 +24,13 @@ served by GitHub Pages from the `main` branch.
 ## Page Structure (`index.html`)
 
 Header (bio, links, round photo) → News → Experience → Publications →
-Miscellanea → footer.
+Honors & Awards → footer.
 
-*   **Experience & Miscellanea rows** use `.misc-row` with a pastel
+*   **Experience rows** use `.misc-row` with a pastel
     `.colored-box` label on the left. Experience roles use `.exp-role` (title
     left, dates right) followed by an `.exp-list` of bullets.
+*   **News and Honors & Awards** are `.news` bullet lists whose items open with
+    a bold date: `[Mon. YYYY]` in News, the year only in Honors & Awards.
 *   **Company links**: in the bio, in News items about joining a company, and
     in Experience role lines, each company name links to its official site,
     parent included ("Green SM (Vingroup)" links both; VinSOC is written
@@ -66,7 +68,7 @@ Miscellanea → footer.
 *   `#ffffd0` (`--highlight-bg`): highlighted (award-winning) paper rows.
 *   `#e4e4e0` (`--border`): hairlines, e.g. the ring around the round photo.
 *   Homepage-only accents: award text `#d40000` / `#c64848` and the pastel
-    Experience / Miscellanea boxes.
+    Experience boxes.
 
 ## Typography Policy
 
