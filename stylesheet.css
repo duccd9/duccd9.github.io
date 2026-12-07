@@ -223,13 +223,12 @@ h2 {
   gap: 0 12px;
 }
 
-.exp-list {
-  margin: 4px 0 12px;
-  padding-left: 18px;
+.exp-role + .exp-role {
+  margin-top: 4px;
 }
 
-.exp-list:last-child {
-  margin-bottom: 0;
+.exp-role em {
+  margin-left: auto; /* keeps a wrapped date on the right */
 }
 
 .papers {

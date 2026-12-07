@@ -27,9 +27,9 @@ Header (bio, links, round photo) → News → Experience → Publications →
 Honors & Awards → footer.
 
 *   **Experience** lists each company as an `.exp-company` block: the company
-    name as a plain-text `h3`, then its roles. Experience roles use
-    `.exp-role` (title left, dates right) followed by an `.exp-list` of
-    bullets.
+    name as a plain-text `h3`, then one `.exp-role` line per role (title
+    left, dates right). The owner chose to show no project descriptions
+    under the roles.
 *   **News and Honors & Awards** are `.news` bullet lists whose items open with
     a bold date: `[Mon. YYYY]` in News, the year only in Honors & Awards.
 *   **Company links**: in the bio, in News items about joining a company, and
