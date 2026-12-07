@@ -15,11 +15,11 @@
                               elements.
      --accent-hover  #f09228  Hover/focus state for links.
      --highlight-bg  #ffffd0  Highlighted paper rows.
-     (Homepage-only accents: award badges #d40000 / #c64848, and the pastel
-      Experience boxes.)
+     (Homepage-only accent: award text #d40000 / #c64848.)
 
    Typography:
-     32px title, 22px h2, 14px body (normal ~1.2 leading), 13px footer.
+     32px title, 22px h2, 18px h3 (Experience companies), 14px body
+     (normal ~1.2 leading), 13px footer.
    ========================================================================== */
 
 /* Lato — latin-ext italic 400 */
@@ -206,8 +206,14 @@ h2 {
   margin: 4px 0;
 }
 
-.experience .misc-row {
-  align-items: start;
+.exp-company {
+  margin-top: 16px;
+}
+
+.exp-company h3 {
+  margin: 0 0 4px;
+  font-size: 18px;
+  font-weight: 400;
 }
 
 .exp-role {
@@ -233,8 +239,7 @@ h2 {
   margin-top: 10px;
 }
 
-.paper,
-.misc-row {
+.paper {
   display: grid;
   grid-template-columns: 192px minmax(0, 1fr);
   align-items: center;
@@ -244,17 +249,11 @@ h2 {
   background-color: var(--highlight-bg);
 }
 
-.paper-media,
-.misc-badge {
+.paper-media {
   padding: 16px;
 }
 
-.misc-badge {
-  text-align: center;
-}
-
-.paper-info,
-.misc-links {
+.paper-info {
   padding: 8px;
 }
 
@@ -325,13 +324,6 @@ h2 {
   pointer-events: auto;
 }
 
-.colored-box {
-  color: var(--text);
-  padding: 20px;
-  display: inline-block;
-  border-radius: 10px;
-}
-
 .site-footer {
   text-align: right;
   font-size: 13px;
@@ -369,18 +361,15 @@ h2 {
     font-size: 28px;
   }
 
-  .paper,
-  .misc-row {
+  .paper {
     grid-template-columns: 124px minmax(0, 1fr);
   }
 
-  .paper-media,
-  .misc-badge {
+  .paper-media {
     padding: 12px 8px 12px 12px;
   }
 
-  .paper-info,
-  .misc-links {
+  .paper-info {
     padding: 10px 12px 10px 6px;
   }
 
@@ -388,15 +377,6 @@ h2 {
   .two {
     width: 104px;
     height: 104px;
-  }
-
-  .colored-box {
-    padding: 12px 8px;
-    width: 104px;
-  }
-
-  .colored-box h2 {
-    font-size: 15px;
   }
 
   .site-footer {

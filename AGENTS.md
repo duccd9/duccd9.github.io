@@ -26,9 +26,10 @@ served by GitHub Pages from the `main` branch.
 Header (bio, links, round photo) → News → Experience → Publications →
 Honors & Awards → footer.
 
-*   **Experience rows** use `.misc-row` with a pastel
-    `.colored-box` label on the left. Experience roles use `.exp-role` (title
-    left, dates right) followed by an `.exp-list` of bullets.
+*   **Experience** lists each company as an `.exp-company` block: the company
+    name as a plain-text `h3`, then its roles. Experience roles use
+    `.exp-role` (title left, dates right) followed by an `.exp-list` of
+    bullets.
 *   **News and Honors & Awards** are `.news` bullet lists whose items open with
     a bold date: `[Mon. YYYY]` in News, the year only in Honors & Awards.
 *   **Company links**: in the bio, in News items about joining a company, and
@@ -37,10 +38,9 @@ Honors & Awards → footer.
     alone, without "(Vingroup)"): Green SM
     `https://www.greensm.com/`, VinSOC `https://vinsoc.ai/en`, Vingroup
     `https://vingroup.net/`, FPT Smart Cloud `https://fptsmartcloud.com/`,
-    VinBigData `https://vinbigdata.com/`. Elsewhere (the pastel box labels,
-    awards, bullets) names stay plain text; blue link text is also hard to
-    read on the pastel boxes. Add a link only after checking it is the
-    company's official site.
+    VinBigData `https://vinbigdata.com/`. Elsewhere (the company headings in
+    Experience, awards, bullets) names stay plain text. Add a link only after
+    checking it is the company's official site.
 *   **Links open in a new tab** through the single `<base target="_blank">`
     in `<head>` (browsers treat it as `noopener`): don't add `target`/`rel` to
     individual links. An in-page anchor (`href="#..."`), if one is ever
@@ -67,13 +67,13 @@ Honors & Awards → footer.
     only**.
 *   `#ffffd0` (`--highlight-bg`): highlighted (award-winning) paper rows.
 *   `#e4e4e0` (`--border`): hairlines, e.g. the ring around the round photo.
-*   Homepage-only accents: award text `#d40000` / `#c64848` and the pastel
-    Experience boxes.
+*   Homepage-only accent: award text `#d40000` / `#c64848`.
 
 ## Typography Policy
 
-*   `32px` title (`h1`), `22px` section headings (`h2`), **`14px` body** with
-    Lato's default `normal` (~1.20) line-height, and `13px` footer.
+*   `32px` title (`h1`), `22px` section headings (`h2`), `18px` company names
+    in Experience (`h3`), **`14px` body** with Lato's default `normal` (~1.20)
+    line-height, and `13px` footer.
 *   The Lato files served by Google Fonts cover Latin text but not Vietnamese
     tone marks (e.g. "ứ"). Keep page text in English without diacritics, or add
     a Vietnamese-capable font before using them.
