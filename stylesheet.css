@@ -233,6 +233,10 @@ h2 {
   margin-top: 10px;
 }
 
+.papers-note {
+  margin: 0 16px 16px;
+}
+
 .paper,
 .misc-row {
   display: grid;
