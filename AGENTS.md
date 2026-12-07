@@ -23,23 +23,20 @@ served by GitHub Pages from the `main` branch.
 
 ## Page Structure (`index.html`)
 
-Header (bio, links, round photo) → News → Experience → Publications →
-Honors & Awards → footer.
+Header (bio, links, round photo) → News → Publications → Honors & Awards →
+footer. The owner chose to have no Experience section: the bio and News
+cover their work history.
 
-*   **Experience** lists each company as an `.exp-company` block: the company
-    name as a plain-text `h3`, then one `.exp-role` line per role (title
-    left, dates right). The owner chose to show no project descriptions
-    under the roles.
 *   **News and Honors & Awards** are `.news` bullet lists whose items open with
     a bold date: `[Mon. YYYY]` in News, the year only in Honors & Awards.
-*   **Company links**: in the bio, in News items about joining a company, and
-    in Experience role lines, each company name links to its official site,
+*   **Company links**: in the bio and in News items about joining a company,
+    each company name links to its official site,
     parent included ("Green SM (Vingroup)" links both; VinSOC is written
     alone, without "(Vingroup)"): Green SM
     `https://www.greensm.com/`, VinSOC `https://vinsoc.ai/en`, Vingroup
     `https://vingroup.net/`, FPT Smart Cloud `https://fptsmartcloud.com/`,
-    VinBigData `https://vinbigdata.com/`. Elsewhere (the company headings in
-    Experience, awards, bullets) names stay plain text. Add a link only after
+    VinBigData `https://vinbigdata.com/`. Elsewhere (awards, other
+    bullets) names stay plain text. Add a link only after
     checking it is the company's official site.
 *   **Links open in a new tab** through the single `<base target="_blank">`
     in `<head>` (browsers treat it as `noopener`): don't add `target`/`rel` to
@@ -71,9 +68,8 @@ Honors & Awards → footer.
 
 ## Typography Policy
 
-*   `32px` title (`h1`), `22px` section headings (`h2`), `18px` company names
-    in Experience (`h3`), **`14px` body** with Lato's default `normal` (~1.20)
-    line-height, and `13px` footer.
+*   `32px` title (`h1`), `22px` section headings (`h2`), **`14px` body** with
+    Lato's default `normal` (~1.20) line-height, and `13px` footer.
 *   The Lato files served by Google Fonts cover Latin text but not Vietnamese
     tone marks (e.g. "ứ"). Keep page text in English without diacritics, or add
     a Vietnamese-capable font before using them.
