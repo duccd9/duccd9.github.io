@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" font-family="Helvetica, Arial, sans-serif">
+  <title>Training pipeline: VLSP + FinQA data, Qwen3-235B reasoning traces, SFT of Qwen3-8B, then PCPO via GRPO</title>
+  <rect x="0.5" y="0.5" width="159" height="159" rx="8" fill="#ffffff" stroke="#e4e4e0"/>
+  <text x="14" y="23" font-size="12" font-weight="700" fill="#191919">Training pipeline</text>
+  <g font-size="11" font-weight="700" text-anchor="middle">
+    <rect x="14.5" y="34.5" width="131" height="21" rx="4" fill="#ffffff" stroke="#c2c2c2"/>
+    <text x="80" y="49" fill="#191919">VLSP + FinQA data</text>
+    <rect x="14" y="64" width="132" height="22" rx="4" fill="#008a17"/>
+    <text x="80" y="79" fill="#ffffff">Qwen3-235B traces</text>
+    <rect x="14" y="94" width="132" height="22" rx="4" fill="#008a17"/>
+    <text x="80" y="109" fill="#ffffff">SFT · Qwen3-8B</text>
+    <rect x="14" y="124" width="132" height="22" rx="4" fill="#008a17"/>
+    <text x="80" y="139" fill="#ffffff">PCPO via GRPO</text>
+  </g>
+  <g fill="#9a9a9a">
+    <path d="M76 58.5h8l-4 4.5z"/>
+    <path d="M76 88.5h8l-4 4.5z"/>
+    <path d="M76 118.5h8l-4 4.5z"/>
+  </g>
+</svg>

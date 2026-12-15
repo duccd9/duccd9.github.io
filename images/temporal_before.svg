@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="160" viewBox="0 0 160 160" font-family="Helvetica, Arial, sans-serif">
+  <title>Temporal reasoning examples: June 1297 minus 1 year 2 months is April 1296; repairing a bike plausibly takes 2 hours, not 1 month</title>
+  <rect x="0.5" y="0.5" width="159" height="159" rx="8" fill="#ffffff" stroke="#e4e4e0"/>
+  <text x="14" y="23" font-size="12" font-weight="700" fill="#191919">Temporal reasoning</text>
+  <!-- Date arithmetic: two calendar pages -->
+  <rect x="14.5" y="34.5" width="47" height="47" rx="5" fill="#ffffff" stroke="#c2c2c2"/>
+  <path d="M14.5 39.5a5 5 0 0 1 5-5h37a5 5 0 0 1 5 5v8h-47z" fill="#257de0"/>
+  <rect x="98.5" y="34.5" width="47" height="47" rx="5" fill="#ffffff" stroke="#c2c2c2"/>
+  <path d="M98.5 39.5a5 5 0 0 1 5-5h37a5 5 0 0 1 5 5v8h-47z" fill="#257de0"/>
+  <g font-weight="700" text-anchor="middle">
+    <text x="38" y="44.5" font-size="9" fill="#ffffff">JUN</text>
+    <text x="38" y="70" font-size="14" fill="#191919">1297</text>
+    <text x="122" y="44.5" font-size="9" fill="#ffffff">APR</text>
+    <text x="122" y="70" font-size="14" fill="#191919">1296</text>
+  </g>
+  <text x="80" y="54" font-size="9.5" fill="#666666" text-anchor="middle">−1y 2m</text>
+  <path d="M66 62h24M88 58.5l4 3.5-4 3.5" fill="none" stroke="#666666" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Duration QA: plausible vs implausible answers -->
+  <text x="14" y="104" font-size="10.5" fill="#191919">Repairing a bike takes…</text>
+  <rect x="14.5" y="113.5" width="61" height="21" rx="10.5" fill="#ffffff" stroke="#c2c2c2"/>
+  <path d="M22 124.5l3 3 6-6.5" fill="none" stroke="#0aac23" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="35" y="128" font-size="10.5" fill="#191919">2 hours</text>
+  <rect x="84.5" y="113.5" width="61" height="21" rx="10.5" fill="#ffffff" stroke="#c2c2c2"/>
+  <path d="M91.5 121l6 6m0-6l-6 6" fill="none" stroke="#dc3c3d" stroke-width="2" stroke-linecap="round"/>
+  <text x="104" y="128" font-size="10.5" fill="#191919">1 month</text>
+</svg>
